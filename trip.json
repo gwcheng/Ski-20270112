@@ -1,0 +1,182 @@
+{
+  "name": "2027貓魔",
+  "startDate": "2027-01-12",
+  "endDate": "2027-01-17",
+  "skiDays": 4,
+  "notes": "",
+  "days": [
+    {
+      "dayIndex": 0,
+      "title": "出發日",
+      "note": "長榮 BR184\n07:55桃機→12:00成田\nSkyliner\n成田機場→上野(約45分)\n新幹線\n上野→郡山(約1小時15分)\n宿多美迎 EXPRESS 郡山飯店"
+    },
+    {
+      "dayIndex": 1,
+      "title": "抵達雪場&滑雪",
+      "note": "巴士\n郡山 08:45→ 磐梯山溫泉Hotel 10:00\n租裝備\n滑雪\n宿磐梯山溫泉Hotel"
+    },
+    {
+      "dayIndex": 2,
+      "title": "滑雪",
+      "note": "滑雪\n宿磐梯山溫泉Hotel"
+    },
+    {
+      "dayIndex": 3,
+      "title": "滑雪",
+      "note": "滑雪\n宿磐梯山溫泉Hotel"
+    },
+    {
+      "dayIndex": 4,
+      "title": "滑雪&退房日",
+      "note": "滑雪\n磐梯山溫泉Hotel 17:20→郡山站18:35\n19:45 燒肉歡樂趴\n宿多美迎 EXPRESS 郡山飯店"
+    },
+    {
+      "dayIndex": 5,
+      "title": "回程",
+      "note": "新幹線\n郡山站→上野(約1小時12分)\nSkyliner\n上野→成田機場(約45分)\n\n1）Skyliner 55号\n京成上野 14:20 出發 → 日暮里 14:25 → 空港第2ビル（成田 T2·3）15:01 到達 → 成田空港（T1）15:03\n\n2）Skyliner 157号\n京成上野 14:35 出發 → 日暮里 14:40 → 青砥 14:50 → 新鎌ヶ谷 15:02 → 空港第2ビル（成田 T2·3）15:21 到達 → 成田空港（T1）15:23\n\n全車指定席，大人 ¥2,580，需買 Liner 券。\n華航 CI105 17:45 從成田 T2 出發，建議搭 14:20 那班比較有緩衝；14:35 是這兩班裡最晚的，15:21 到 T2，距起飛約 2 小時 24 分。\n華航CI105 \n17:45成田→20:55桃機"
+    }
+  ],
+  "links": [
+    {
+      "dayIndex": 0,
+      "label": "飯店位置",
+      "url": "https://maps.app.goo.gl/yxdJGqBAk3p1xQRk8"
+    },
+    {
+      "dayIndex": 1,
+      "label": "雪場官網",
+      "url": "https://www.nekoma.co.jp/"
+    },
+    {
+      "dayIndex": 4,
+      "label": "燒肉位置",
+      "url": "https://maps.app.goo.gl/HdAfmTgjdiZvWJuUA?g_st=ic"
+    },
+    {
+      "dayIndex": 4,
+      "label": "飯店位置",
+      "url": ""
+    }
+  ],
+  "lodging": [
+    {
+      "date": "2027-01-12",
+      "name": "Dormy Inn koriyama",
+      "note": "含早餐",
+      "mapsUrl": "https://maps.app.goo.gl/yxdJGqBAk3p1xQRk8"
+    },
+    {
+      "date": "2027-01-13",
+      "name": "磐梯山温泉ホテル by 星野リゾート",
+      "note": "一泊二食含早晚餐",
+      "mapsUrl": "https://maps.app.goo.gl/8kbD9uTWSF2mihFh9?g_st=ic"
+    },
+    {
+      "date": "2027-01-14",
+      "name": "磐梯山温泉ホテル by 星野リゾート",
+      "note": "一泊二食含早晚餐",
+      "mapsUrl": "https://maps.app.goo.gl/8kbD9uTWSF2mihFh9?g_st=ic"
+    },
+    {
+      "date": "2027-01-15",
+      "name": "磐梯山温泉ホテル by 星野リゾート",
+      "note": "一泊二食含早晚餐",
+      "mapsUrl": "https://maps.app.goo.gl/8kbD9uTWSF2mihFh9?g_st=ic"
+    },
+    {
+      "date": "2027-01-16",
+      "name": "Dormy Inn koriyama",
+      "note": "含早餐",
+      "mapsUrl": "https://maps.app.goo.gl/yxdJGqBAk3p1xQRk8"
+    }
+  ],
+  "budget": [
+    {
+      "label": "Dormy Inn住宿費用",
+      "amount": 4252,
+      "note": "",
+      "paid": false
+    },
+    {
+      "label": "接駁車費用",
+      "amount": 738,
+      "note": "",
+      "paid": true
+    },
+    {
+      "label": "雪票",
+      "amount": 18488,
+      "note": "",
+      "paid": true
+    },
+    {
+      "label": "裝備租借",
+      "amount": 0,
+      "note": "",
+      "paid": false
+    },
+    {
+      "label": "燒肉",
+      "amount": 1596,
+      "note": "",
+      "paid": false
+    },
+    {
+      "label": "星野住宿",
+      "amount": 13890,
+      "note": "",
+      "paid": true
+    }
+  ],
+  "gear": [
+    {
+      "label": "雪鏡",
+      "checked": false
+    },
+    {
+      "label": "安全帽",
+      "checked": false
+    },
+    {
+      "label": "防摔褲",
+      "checked": false
+    },
+    {
+      "label": "滑雪手套",
+      "checked": false
+    },
+    {
+      "label": "護照",
+      "checked": false
+    },
+    {
+      "label": "雪鞋",
+      "checked": false
+    },
+    {
+      "label": "雪板",
+      "checked": false
+    },
+    {
+      "label": "雪衣",
+      "checked": false
+    },
+    {
+      "label": "雪褲",
+      "checked": false
+    },
+    {
+      "label": "護膝",
+      "checked": false
+    },
+    {
+      "label": "保暖內層",
+      "checked": false
+    },
+    {
+      "label": "雪襪",
+      "checked": false
+    }
+  ],
+  "updatedAt": "2026-12-14T06:22:59.026Z"
+}
