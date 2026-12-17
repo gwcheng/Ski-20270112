@@ -25,11 +25,16 @@ ul{list-style:none;padding:0;margin:6px 0}li{padding:5px 0;font-weight:600}
 .photos{display:flex;flex-wrap:wrap;gap:18px;justify-content:center}
 .pol{background:#fff;border:3px solid #141414;border-radius:6px;box-shadow:5px 5px 0 rgba(20,20,20,.85);padding:8px 8px 10px;margin:0;width:min(300px,86vw)}
 .pol img{width:100%;display:block;border-radius:3px}.pol figcaption{text-align:center;font-weight:800;padding-top:8px}
+.sharebtn{display:inline-block;margin-top:16px;border:3px solid #141414;border-radius:14px;background:#ff8fab;color:#141414;font-weight:900;font-size:17px;padding:12px 26px;box-shadow:0 5px 0 #141414;cursor:pointer;font-family:inherit}
+.sharebtn:active{transform:translateY(4px);box-shadow:0 1px 0 #141414}
+#sharemsg{font-weight:800;margin:10px 0 0;min-height:20px}
 .foot{text-align:center;margin-top:28px;font-weight:800;letter-spacing:2px;font-size:12px}
 </style></head><body><div class="wrap">
 <header class="hero"><div class="pix">★ SKI ARCADE ★</div><h1>2027貓魔</h1>
 <div><span class="tag">2027-01-12 → 2027-01-17</span><span class="tag">6 天 5 夜</span><span class="tag">滑雪 4 天</span><span class="tag" id="xppct">裝備完成 0%</span></div>
 <div class="xp" style="margin-top:16px"><div class="xpf" id="xpfill"></div></div>
+<button type="button" class="sharebtn" id="sharebtn">📤 分享這個行程</button>
+<p id="sharemsg" role="status"></p>
 </header>
 
 <section class="card"><div class="stage">STAGE 1</div><h3>第 1 天 · 2027-01-12</h3><p class="t">出發日</p><p class="pre">長榮 BR184
@@ -45,7 +50,7 @@ Skyliner
 宿磐梯山溫泉Hotel</p><div class="links"><a class="linkbtn" href="https://www.nekoma.co.jp/" target="_blank" rel="noreferrer">🔗 雪場官網</a></div></section><section class="card"><div class="stage">STAGE 3</div><h3>第 3 天 · 2027-01-14</h3><p class="t">滑雪</p><p class="pre">滑雪
 宿磐梯山溫泉Hotel</p></section><section class="card"><div class="stage">STAGE 4</div><h3>第 4 天 · 2027-01-15</h3><p class="t">滑雪</p><p class="pre">滑雪
 宿磐梯山溫泉Hotel</p></section><section class="card"><div class="stage">STAGE 5</div><h3>第 5 天 · 2027-01-16</h3><p class="t">滑雪&amp;退房日</p><p class="pre">滑雪
-磐梯山溫泉Hotel 17:20→郡山站18:35
+磐梯山溫泉Hotel 17:25→郡山站18:40
 19:45 燒肉歡樂趴
 宿多美迎 EXPRESS 郡山飯店</p><div class="links"><a class="linkbtn" href="https://maps.app.goo.gl/HdAfmTgjdiZvWJuUA?g_st=ic" target="_blank" rel="noreferrer">🔗 燒肉位置</a></div></section><section class="card"><div class="stage">STAGE 6</div><h3>第 6 天 · 2027-01-17</h3><p class="t">回程</p><p class="pre">新幹線
 郡山站→上野(約1小時12分)
@@ -69,6 +74,29 @@ Skyliner
 </div>
 <script>
 (function(){
+  var shareBtn=document.getElementById("sharebtn");
+  var shareMsg=document.getElementById("sharemsg");
+  function copyUrl(){
+    function done(ok){if(shareMsg)shareMsg.textContent=ok?"網址已複製 ✓ 貼給夥伴就能看":"複製失敗，請複製瀏覽器網址列的連結分享";}
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(location.href).then(function(){done(true);},function(){fallback();});
+    }else{fallback();}
+    function fallback(){
+      var ta=document.createElement("textarea");
+      ta.value=location.href;ta.style.position="fixed";ta.style.opacity="0";
+      document.body.appendChild(ta);ta.focus();ta.select();
+      var ok=false;try{ok=document.execCommand("copy");}catch(e){}
+      ta.remove();done(ok);
+    }
+  }
+  if(shareBtn)shareBtn.addEventListener("click",function(){
+    if(navigator.share){
+      navigator.share({title:document.title,text:document.title,url:location.href}).catch(function(e){
+        if(e&&e.name==="AbortError")return;
+        copyUrl();
+      });
+    }else{copyUrl();}
+  });
   var stamp="wzqi4q";
   var boxes=[].slice.call(document.querySelectorAll("input[type=checkbox][data-gear]"));
   var storeKey="ski-arcade-gear:"+location.pathname;
